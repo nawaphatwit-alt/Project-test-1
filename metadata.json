@@ -1,0 +1,6 @@
+{
+  "name": "แจ้งหนี้รายเดือน — Monthly Debt & Headroom Tracker",
+  "description": "เว็บแอปจัดการหนี้ที่ต้องชำระรายเดือน คำนวณดอกเบี้ยอัตโนมัติ แยกบิลตามบัตร ประเมิน Headroom และเชื่อมต่อ Google Sheets แบบเรียลไทม์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

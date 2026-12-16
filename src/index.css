@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --lb-canvas: #f4f6fb;
+    --lb-surface: #ffffff;
+    --lb-ink: #323654;
+    --lb-muted: #636689;
+    --lb-steel: #bdc3dc;
+    --lb-border: #dfe4f2;
+    --font-sukhumvit: 'Sukhumvit Set', 'Prompt', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  html,
+  body,
+  button,
+  input,
+  select,
+  textarea {
+    font-family: var(--font-sukhumvit);
+  }
+
+  body {
+    background-color: var(--lb-canvas);
+    color: var(--lb-ink);
+  }
+
+  .font-display,
+  .font-sans {
+    font-family: var(--font-sukhumvit);
+  }
+
+  .font-mono-num {
+    font-family: var(--font-sukhumvit);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
